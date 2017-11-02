@@ -3,7 +3,7 @@
 See the [CICE wiki](https://github.com/CICE-Consortium/CICE/wiki) for additional information, including release notes for versions 4 and 5.
 
 ## Copyright and Licensing information
-The CICE sea ice model code is now [licensed](https://github.com/CICE-Consortium/CICE/blob/master/LICENSE.pdf) for use through the CICE Consortium.  The previous copyright information is available for each model version in [cice/drivers/cice/CICE.F90](https://github.com/CICE-Consortium/CICE-svn-trunk/cice/drivers/cice/CICE.F90). 
+The CICE sea ice model code is now [licensed](https://github.com/CICE-Consortium/CICE-svn-trunk/LICENSE.pdf) for use through the CICE Consortium.  The previous copyright information is available for each model version in [cice/drivers/cice/CICE.F90](https://github.com/CICE-Consortium/CICE-svn-trunk/cice/drivers/cice/CICE.F90). 
 
 ## Data files
 Some data files included in code distributions from the svn repository are too large to be kept on github.  These are available from our ftp server, as noted on the [Testing CICE](https://github.com/CICE-Consortium/CICE/wiki/Testing-CICE) wiki page.  The data directory structure has changed and therefore the data files will need to be moved into the proper directories for the previous releases.  This information is available in the pdf documentation for each release, which can be found in [cice/doc/cicedoc.pdf](https://github.com/CICE-Consortium/CICE-svn-trunk/cice/doc/cicedoc.pdf).
