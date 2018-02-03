@@ -2,8 +2,8 @@
 
 This repository contains the CICE sea ice numerical model prior to version 6. For additional information on current versions of CICE see the [CICE wiki](https://github.com/CICE-Consortium/CICE/wiki) .     
 
-## Release Notes  
-Release information from CICE versions prior to version 6 is contained in the [Release Notes](https://github.com/CICE-Consortium/CICE-svn-trunk/releases) for each tagged version of this repository.
+## Releases  
+Release information from CICE versions prior to version 6 is contained in the [Release Notes](https://github.com/CICE-Consortium/CICE-svn-trunk/releases) for each tagged version of this repository.  These releases are available as branches in this repository or as tarballs from the [Release](https://github.com/CICE-Consortium/CICE-svn-trunk/releases) page.
 
 ## Copyright and Licensing information
 The CICE sea ice model code is now [licensed](https://github.com/CICE-Consortium/CICE-svn-trunk/blob/master/LICENSE.pdf) for use through the CICE Consortium.  The previous copyright information is available for each model version in [cice/drivers/cice/CICE.F90](https://github.com/CICE-Consortium/CICE-svn-trunk/blob/master/cice/drivers/cice/CICE.F90). 
