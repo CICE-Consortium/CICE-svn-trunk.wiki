@@ -4,7 +4,7 @@ If you expect to make any changes to the code, we recommend that you work in the
 
 Release tags from svn are available in this git repository and can be obtained the following ways:
 ### Tarball
-Download a tarball for a particular version from the release page. Information on releases is available in the [CICE Versions Index (pre version 6)](https://github.com/CICE-Consortium/CICE-svn-trunk/wiki/CICE-Versions-Index-(pre-version-6)).
+Download a tarball for a particular version from the release page. Information on releases is available in the [CICE Versions Index (older)](https://github.com/CICE-Consortium/CICE-svn-trunk/wiki/CICE-Versions-Index-(older)).
 
 ### Using git or svn
 Checkout at the command line using git or svn commands. The pull-down list under "Branch: master" on the [CICE-svn-trunk github page](https://github.com/CICE-Consortium/CICE-svn-trunk) shows all of the available release versions.
