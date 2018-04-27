@@ -1,4 +1,4 @@
-## Obtaining a pre version 6 CICE release
+## Obtaining a CICE release prior to version 6 
 
 If you expect to make any changes to the code, we recommend that you work in the CICE and Icepack repositories.  Changes made to code in this repository will not be accepted, other than critical bug fixes.
 
